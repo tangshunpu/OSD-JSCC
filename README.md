@@ -15,6 +15,7 @@
   <a href="https://huggingface.co/spaces/tangshunpu/OSD-JSCC-P"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Try%20Demo-Hugging%20Face-blue" alt="Try Demo"></a>
   <a href="https://colab.research.google.com/github/tangshunpu/OSD-JSCC/blob/main/demo.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a>
   <a href="https://huggingface.co/tangshunpu/OSD-JSCC"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Weights-Hugging%20Face-yellow" alt="Weights on Hugging Face"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/Original%20code%20%26%20docs-MITNC--1.0-blue" alt="Original code and documentation: MITNC-1.0"></a>
 </p>
 
 <p align="center">
@@ -302,7 +303,17 @@ Shunpu Tang and Qianqian Yang. OSD-JSCC: Neural Joint Source-Channel Coding with
 }
 ```
 
+## License
+
+The original project source code and documentation are available under the
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). This license does not cover model
+weights, datasets, images, or third-party materials. SD-Turbo and its
+derivatives remain subject to the applicable
+[Stability AI Community License](https://huggingface.co/stabilityai/sd-turbo/blob/main/LICENSE.md).
+
 ## 🙏 Acknowledgements
+
+Some development was assisted by Claude, as credited in the commit history.
 
 This work builds on [SD-Turbo](https://huggingface.co/stabilityai/sd-turbo),
 [diffusers](https://github.com/huggingface/diffusers),
