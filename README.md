@@ -313,7 +313,7 @@ derivatives remain subject to the applicable
 
 ## 🙏 Acknowledgements
 
-Some development was assisted by Claude, as credited in the commit history.
+Some development was assisted by Claude, as credited in the commit history. However, we release the original project code and documentation under [MITNC-1.0](LICENSE).
 
 This work builds on [SD-Turbo](https://huggingface.co/stabilityai/sd-turbo),
 [diffusers](https://github.com/huggingface/diffusers),
